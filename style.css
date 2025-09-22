@@ -1,0 +1,17 @@
+h1
+{
+    color: blue;
+    text-align: right;
+    background-color: rgb(57, 236, 246);
+}
+
+ul
+{
+    background-color: rgb(32, 0, 106);
+    text-align: left;
+}
+
+a
+{
+    color: gold;
+}
